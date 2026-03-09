@@ -1,0 +1,19 @@
+{
+  "name": "myclaw",
+  "version": "0.1.0",
+  "description": "MVP personal AI assistant inspired by OpenClaw",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start:gateway": "node dist/index.js",
+    "chat": "node dist/channels/cli/chat.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "24"
+  },
+  "engines": {
+    "node": "24"
+  }
+}
